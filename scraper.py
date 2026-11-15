@@ -16,7 +16,7 @@ from database import *
 page_link = "https://rutracker.org/forum/viewtopic.php?t={}"
 # fist magnet at topic = 2142
 # from 3_800_000 and up to 100_000 is full, including N/A
-topic_limit = 4_100_000
+topic_limit = 6_950_000
 
 # Real Chrome profile used to pass the Cloudflare challenge. It is kept between runs,
 # so the challenge usually needs to be solved only once in a while.
